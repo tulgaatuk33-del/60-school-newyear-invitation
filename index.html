@@ -39,7 +39,7 @@ footer{text-align:center;color:#cbd3e4;font:12px Arial,sans-serif;padding:10px 0
 <div class="snow"></div>
 <main>
   <div class="poster-frame">
-    <img class="Шинэ жилийн цэнгүүн_ 60-р сургууль" src="assets/Шинэ жилийн цэнгүүн_ 60-р сургууль.png" alt="Нийслэлийн Ерөнхий Боловсролын 60-р сургуулийн шинэ жилийн урилга постер">
+    <img class="poster" src="./assets/poster.png.png" alt="Нийслэлийн Ерөнхий Боловсролын 60-р сургуулийн шинэ жилийн урилга постер">
   </div>
   <section class="intro">
     <h1>Та бүхнийг хүрэлцэн ирэхийг урьж байна!</h1>
@@ -76,19 +76,25 @@ footer{text-align:center;color:#cbd3e4;font:12px Arial,sans-serif;padding:10px 0
       <a class="btn alt" href="#rsvp">Ирц баталгаажуулах</a>
     </div>
   </section>
+<section class="panel" id="rsvp">
+  <h2>Ирц баталгаажуулах</h2>
+  <form id="guestForm">
+    <label for="guestName">Овог, нэр</label>
+    <input id="guestName" required placeholder="Нэрээ бичнэ үү">
 
-  <section class="panel" id="rsvp">
-    <h2>Ирц баталгаажуулах</h2>
-    <form id="guestForm">
-      <label for="guestName">Овог, нэр</label>
-      <input id="guestName" required placeholder="Нэрээ бичнэ үү">
-      <label for="attendance">Таксаа төлсөн эсэх</label>
-      <select id="attendance"><option value="Бүрэн төлсөн">Бүрэн төлсөн</option><option value="Хэсэгчлэн төлсөн">Хэсэгчлэн төлсөн</option></select>
- <label for="guestName">Утас</label>
-      <input id="guestName" required placeholder="Утасны дугаараа оруулна уу">
-                  <button type="submit">Хариу илгээх</button>
-      <div class="msg" id="message">Онлайн бүртгэл.</div>
-    </form>
+    <label for="guestPhone">Утасны дугаар</label>
+    <input id="guestPhone" type="tel" required placeholder="Утасны дугаараа оруулна уу">
+
+    <label for="attendance">Таксаа төлсөн эсэх</label>
+    <select id="attendance" required>
+      <option value="Бүрэн төлсөн">Бүрэн төлсөн</option>
+      <option value="Хэсэгчлэн төлсөн">Хэсэгчлэн төлсөн</option>
+      <option value="Төлөөгүй">Төлөөгүй</option>
+    </select>
+
+    <button type="submit">Хариу илгээх</button>
+    <div class="msg" id="message">Бүртгэлээ баталгаажуулна уу.</div>
+  </form>
   </section>
   <footer>НИЙСЛЭЛИЙН ЕБС-ИЙН 60-Р СУРГУУЛЬ · ШИНЭ ЖИЛИЙН ЦЭНГҮҮН · 2026</footer>
 </main>
